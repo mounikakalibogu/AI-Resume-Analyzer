@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer Report</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            padding:30px;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            text-align:center;
+            color:#2c3e50;
+        }
+
+        .card{
+            background:#fafafa;
+            padding:20px;
+            margin-top:20px;
+            border-left:5px solid #3498db;
+            border-radius:5px;
+        }
+
+        .progress{
+            width:100%;
+            background:#ddd;
+            border-radius:20px;
+            overflow:hidden;
+        }
+
+        .progress-bar{
+            width:100%;
+            background:#28a745;
+            color:white;
+            text-align:center;
+            height:30px;
+            line-height:30px;
+            font-weight:bold;
+        }
+
+        ul{
+            padding-left:20px;
+        }
+
+        li{
+            margin-bottom:5px;
+        }
+
+        pre{
+            white-space:pre-wrap;
+            word-wrap:break-word;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Resume Analyzer Report</h1>
+
+    <div class="card">
+        <h2>Resume Score: {{ score }}/100</h2>
+
+        <div class="progress">
+            <div class="progress-bar">
+                {{ score }}%
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>ATS Score: {{ ats_score }}/100</h2>
+    </div>
+
+    <div class="card">
+        <h2>Resume Rank</h2>
+
+        {% if score >= 90 %}
+            <p><b>A+</b></p>
+        {% elif score >= 80 %}
+            <p><b>A</b></p>
+        {% elif score >= 70 %}
+            <p><b>B+</b></p>
+        {% else %}
+            <p><b>C</b></p>
+        {% endif %}
+    </div>
+
+    <div class="card">
+        <h2>Resume Category</h2>
+        <p>{{ category }}</p>
+    </div>
+
+    <div class="card">
+        <h2>Detected Skills</h2>
+
+        <ul>
+            {% for skill in skills %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Missing Skills</h2>
+
+        <ul>
+            {% for skill in missing_skills %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Suggestions</h2>
+
+        <ul>
+            {% for item in suggestions %}
+            <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Feedback</h2>
+        <p>{{ feedback }}</p>
+    </div>
+
+    <div class="card">
+        <h2>Recommended Companies</h2>
+
+        <ul>
+            {% for company in companies %}
+            <li>{{ company }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Recommended Jobs</h2>
+
+        <ul>
+            {% for job in jobs %}
+            <li>{{ job }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Interview Questions</h2>
+
+        <ul>
+            {% for question in questions %}
+            <li>{{ question }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Resume Content</h2>
+        <pre>{{ text }}</pre>
+    </div>
+
+</div>
+
+</body>
+</html>

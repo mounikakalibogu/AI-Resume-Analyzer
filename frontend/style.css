@@ -1,0 +1,14 @@
+.progress {
+    width: 100%;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: #2196F3;
+    color: white;
+    text-align: center;
+    height: 25px;
+    line-height: 25px;
+}
