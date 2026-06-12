@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Resume Analyzer</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background: linear-gradient(135deg,#141e30,#243b55,#4b6cb7);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.upload-card{
+    width:750px;
+    background:white;
+    border-radius:25px;
+    padding:50px;
+    text-align:center;
+    box-shadow:0px 10px 40px rgba(0,0,0,0.3);
+}
+
+.logo{
+    font-size:60px;
+}
+
+.title{
+    color:#0d6efd;
+    font-size:42px;
+    font-weight:bold;
+}
+
+.subtitle{
+    color:#666;
+    margin-bottom:30px;
+}
+
+.btn-analyze{
+    background:linear-gradient(135deg,#0d6efd,#00c6ff);
+    border:none;
+    color:white;
+    padding:14px 40px;
+    font-size:18px;
+    border-radius:12px;
+    font-weight:bold;
+}
+
+.btn-analyze:hover{
+    transform:scale(1.05);
+}
+
+.form-control,
+.form-select{
+    padding:14px;
+    border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="upload-card">
+
+<div class="logo">🚀</div>
+
+<h1 class="title">
+AI Resume Analyzer
+</h1>
+
+<p class="subtitle">
+Upload Resume • ATS Score • Skills Analysis • Career Suggestions • Interview Readiness
+</p>
+
+<form method="POST" enctype="multipart/form-data">
+
+<div class="mb-4">
+
+<input
+type="file"
+name="resume"
+class="form-control"
+required>
+
+</div>
+
+<div class="mb-4">
+
+<select name="role" class="form-select">
+
+<option selected disabled>
+Select Target Career Role
+</option>
+
+<option>Python Developer</option>
+
+<option>Java Developer</option>
+
+<option>Full Stack Developer</option>
+
+<option>Frontend Developer</option>
+
+<option>Backend Developer</option>
+
+<option>AI Engineer</option>
+
+<option>Machine Learning Engineer</option>
+
+<option>Data Scientist</option>
+
+<option>Data Analyst</option>
+
+<option>Cloud Engineer</option>
+
+<option>DevOps Engineer</option>
+
+<option>Cyber Security Analyst</option>
+
+<option>Software Engineer</option>
+
+<option>Web Developer</option>
+
+<option>Mobile App Developer</option>
+
+<option>SAP ABAP Developer</option>
+
+<option>SAP FICO Consultant</option>
+
+<option>SAP MM Consultant</option>
+
+<option>UI UX Designer</option>
+
+</select>
+
+</div>
+
+<button type="submit" class="btn-analyze">
+Analyze Resume
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

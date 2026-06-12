@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Resume Analyzer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#06b6d4);
+}
+
+.container{
+    text-align:center;
+    background:white;
+    padding:60px;
+    border-radius:25px;
+    width:700px;
+    box-shadow:0px 15px 40px rgba(0,0,0,0.3);
+}
+
+.logo{
+    font-size:70px;
+}
+
+h1{
+    color:#2563eb;
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+p{
+    color:#555;
+    font-size:18px;
+    margin-bottom:40px;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:40px;
+}
+
+.feature{
+    background:#f1f5f9;
+    padding:15px;
+    border-radius:12px;
+    min-width:180px;
+    font-weight:600;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 40px;
+    font-size:20px;
+    text-decoration:none;
+    color:white;
+    background:linear-gradient(90deg,#2563eb,#06b6d4);
+    border-radius:50px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+.footer{
+    margin-top:30px;
+    color:#777;
+    font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">🚀</div>
+
+    <h1>AI Resume Analyzer</h1>
+
+    <p>
+        Upload your resume and get ATS Score,
+        Skills Analysis, Career Suggestions,
+        Interview Readiness and PDF Report.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">📄 Resume Analysis</div>
+
+        <div class="feature">🎯 ATS Score</div>
+
+        <div class="feature">💡 Suggestions</div>
+
+        <div class="feature">💼 Career Roles</div>
+
+        <div class="feature">🏢 Companies</div>
+
+        <div class="feature">📥 PDF Report</div>
+
+    </div>
+
+    <a href="/upload" class="btn">
+        Start Analysis
+    </a>
+
+    <div class="footer">
+        AI Powered Resume Screening System
+    </div>
+
+</div>
+
+</body>
+</html>
